@@ -18,13 +18,13 @@ npm run dev
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | Tauri v2 |
-| Backend | Rust |
-| Frontend | Vanilla JavaScript |
-| Build Tool | Vite |
-| Geocoding | Nominatim API (OpenStreetMap) |
+| Layer     | Technology                        |
+| --------- | --------------------------------- |
+| Framework | Tauri v2                          |
+| Backend   | Rust                              |
+| Frontend  | Vanilla JavaScript                |
+| Build Tool| Vite                              |
+| Geocoding | Nominatim API (OpenStreetMap)     |
 
 ## Architecture
 
